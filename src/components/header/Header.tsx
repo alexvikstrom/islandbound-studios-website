@@ -17,7 +17,7 @@ function Header() {
                 <Link to="/" onClick={handleHeaderClick}>
                     <div className="flex flex-row gap-4">
                         <div className="aspect-square w-11.5 h-11.5 flex justify-center items-center">
-                            <img src="/favicon.svg" alt="" className="w-[80%] h-[80%]" />
+                            <img src="/Islandbound-Studios.png" alt="" className="w-[80%] h-[80%]" />
                         </div>
                         <div className="flex flex-col gap-0.5">
                             <h3 className="text-xl font-semibold">IslandBound</h3>
