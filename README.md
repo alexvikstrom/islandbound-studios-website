@@ -22,7 +22,7 @@ Data storing: Data is fetched directly from Roblox's API, but an array with the 
 - What have I learned? I have gotten better at fetching and using data from an API.
 - What do I need to do next? I need to complete the styling of the games page.
 
-### Day 3 - Date: 26.11.2026
-- What have I done?
-- What have I learned? 
-- What do I need to do next? 
+### Day 3 - Date: 2.12.2026
+- What have I done? I have finished styling the Games page. I have also styled the Home page and added an about us section.
+- What have I learned? I have gotten better at styling and have learned that you can create custom icons by drawing in a coordinate system with an SVG.
+- What do I need to do next? I need to add a featured games display to the home page.
