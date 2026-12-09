@@ -1,7 +1,6 @@
 import type { Game } from "../types/game";
 
 export const games: Game[] = [
-    // TODO: change rootplace id's to universe id's, change fetching in games.tsx accordingly.
     {
         universeId: 7671049560, // The forge
     },

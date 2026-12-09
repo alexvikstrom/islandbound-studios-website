@@ -1,6 +1,6 @@
 function Divider() {
     return (
-        <div className="border-t border-neutral-600/40"></div>
+        <div className="h-px bg-neutral-600/40"></div>
     );
 }
 
