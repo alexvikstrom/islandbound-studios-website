@@ -67,7 +67,7 @@ function Games() {
             <main className="px-4 py-4 md:px-8 md:py-8 2xl:px-40 2xl:py-8">
                 <div className="px-3.5">
                     <h1 className="text-4xl font-semibold">Our Games</h1>
-                    <h4 className="text-lg text-neutral-400 font-normal">A portfolio of all our Roblox games.</h4>
+                    <h4 className="text-lg text-neutral-400 font-normal">A portfolio of all our Roblox games</h4>
                 </div>
                 <GamesList gameCards={gameCards} />
                 <Divider />

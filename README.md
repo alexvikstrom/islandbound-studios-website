@@ -31,3 +31,8 @@ Data storing: Data is fetched directly from Roblox's API, but an array with the 
 - What have I done? I have started working on a featured games carousel for the home page.
 - What have I learned? I have learned how to make an infinite carousel
 - What do I need to do next? I need to finish the carousel and tidy up the home page.
+
+### Day 5 - Date: 9.12.2026
+- What have I done? I have finished the Featured Games section and tidied up the entire Home Page with animations and icons.
+- What have I learned? I have learned how to make keyframe animations in css.
+- What do I need to do next? I need to improve the styling of the Games Page slightly.

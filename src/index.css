@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+html {
+    scroll-behavior: smooth;
+}
+
 .hide-scrollbar {
     -ms-overflow-style: none;
     /* IE and Edge */
@@ -13,7 +17,7 @@
 }
 
 .spin-featured-games {
-    animation: scroll-featured 60s infinite linear;
+    animation: scroll-featured 65s infinite linear;
 }
 
 @keyframes scroll-featured {
@@ -24,4 +28,30 @@
     to {
         transform: translateX(-100%);
     }
+}
+
+@keyframes icon-rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    40% {
+        transform: rotate(25deg);
+    }
+
+    70% {
+        transform: rotate(-4deg);
+    }
+
+    85% {
+        transform: rotate(2deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.group:hover .icon-rotate {
+    animation: icon-rotate 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }

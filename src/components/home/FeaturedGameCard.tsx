@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
 import type { FeaturedGameData } from "../../types/game";
 
@@ -10,7 +10,7 @@ type FeaturedGameCardProps = {
 
 function FeaturedGameCard({ featuredGameCard }: FeaturedGameCardProps) {
     return (
-        <li className="group flex-none w-128 h-full">
+        <li className="group flex-none w-lg max-w-[80vw] h-full">
             <div className="bg-neutral-950 transition-colors duration-250 hover:bg-white/10 rounded-2xl h-full">
                 <a href={`https://www.roblox.com/games/${featuredGameCard.rootPlaceId}/`} target="_blank" rel="noopener noreferrer">
                     <div className="h-full flex flex-col gap-1.5 px-3.5 py-3.5">
@@ -29,9 +29,9 @@ function FeaturedGameCard({ featuredGameCard }: FeaturedGameCardProps) {
                                         <h4 className="text-md">{formatNumber(featuredGameCard.playing)}</h4>
                                     </div>
                                 </div>
-                                <div className="flex flex-row items-center justify-center gap-0.5">
+                                <div className="flex flex-row items-center justify-center gap-0.5 group-hover:text-stone-300 transition-colors duration-250">
                                     <p>View on Roblox</p>
-                                    <ArrowUpRight size={18} />
+                                    <ExternalLink size={18} className="icon-rotate" />
                                 </div>
                             </div>
                         </div>

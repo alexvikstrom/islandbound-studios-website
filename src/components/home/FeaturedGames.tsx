@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { FeaturedGameData, GameCardData } from "../../types/game";
+import type { FeaturedGameData } from "../../types/game";
 
 import FeaturedGameCard from "./FeaturedGameCard";
 
