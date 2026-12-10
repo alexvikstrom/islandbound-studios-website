@@ -36,3 +36,8 @@ Data storing: Data is fetched directly from Roblox's API, but an array with the 
 - What have I done? I have finished the Featured Games section and tidied up the entire Home Page with animations and icons.
 - What have I learned? I have learned how to make keyframe animations in css.
 - What do I need to do next? I need to improve the styling of the Games Page slightly.
+
+### Day 5 - Date: 10.12.2026
+- What have I done? I have added a Join Our Community section to the home page and improved the styling with hover effects.
+- What have I learned? I have gotten better at making hover effects
+- What do I need to do next? The project is finished.
