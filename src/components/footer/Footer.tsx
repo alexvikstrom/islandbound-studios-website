@@ -12,6 +12,11 @@ function Footer() {
                     </div>
                 </div>
                 <div className="flex flex-row gap-4 items-center">
+                    <a href="https://discord.com" target="_blank" rel="noopener noreferrer">
+                        <div className="aspect-square h-11.5 px-1 py-1 group flex items-center justify-center">
+                            <img src="/Discord.png" alt="" className="w-[80%] h-[80%] brightness-70 icon-rotate group-hover:brightness-100 transition-all duration-250" />
+                        </div>
+                    </a>
                     <a href="https://x.com" target="_blank" rel="noopener noreferrer">
                         <div className="aspect-square h-11.5 px-1 py-1 group flex items-center justify-center">
                             <img src="/X.png" alt="" className="w-[80%] h-[80%] brightness-70 icon-rotate group-hover:brightness-100 transition-all duration-250" />

@@ -25,4 +25,13 @@ export const games: Game[] = [
     {
         universeId: 210851291, // Build a boat
     },
+    {
+        universeId: 10776692342, // Snipe for animals
+    },
+    {
+        universeId: 113491250, // Phantom forces
+    },
+    {
+        universeId: 10769787444, // ABOVE
+    },
 ] 

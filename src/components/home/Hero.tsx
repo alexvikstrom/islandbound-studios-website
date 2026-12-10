@@ -19,13 +19,13 @@ function Hero() {
                     <p className="text-stone-400 sm:text-lg mt-4 max-w-xl leading-relaxed">We are Islandbound Studios, an independent Roblox game studio creating unique experiences for players around the world.</p>
                     <div className="flex items-center gap-3 mt-7">
                         <Link to="/games">
-                            <div className="group flex flex-row items-center gap-1 px-5.5 py-3 rounded-lg bg-white hover:bg-neutral-400 text-neutral-950 hover:text-neutral-800 transition-colors duration-200">
+                            <div className="group flex flex-row items-center gap-1 px-5.5 py-3 rounded-lg bg-white hover:bg-neutral-400 text-neutral-950 hover:text-neutral-800 duration-200 transition-all hover:-translate-y-0.5">
                                 <p className="font-medium">View our games</p>
                                 <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
                             </div>
                         </Link>
                         <a href="#about-us">
-                            <div className="group flex flex-row items-center gap-1 px-5.5 py-3 rounded-lg bg-neutral-700 hover:bg-neutral-800 hover:text-stone-300 transition-colors duration-200">
+                            <div className="group flex flex-row items-center gap-1 px-5.5 py-3 rounded-lg bg-[#262626] hover:bg-[#1a1a1a] hover:text-stone-300 duration-200 transition-all hover:-translate-y-0.5">
                                 <p className="font-medium">About us</p>
                                 <ArrowDown size={18} className="transition-transform duration-200 group-hover:translate-y-0.5" />
                             </div>
